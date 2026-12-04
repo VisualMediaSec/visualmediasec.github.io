@@ -10,4 +10,8 @@
 		@include vendor('display', 'flex');
 		@include vendor('flex-direction', 'row-reverse');
 		min-height: 100vh;
+
+		@include breakpoint(small) {
+			@include vendor('flex-direction', 'column-reverse');
+		}
 	}

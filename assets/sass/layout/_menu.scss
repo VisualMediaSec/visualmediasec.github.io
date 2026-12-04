@@ -95,4 +95,33 @@
 				}
 			}
 		}
+		@include breakpoint(small) {
+			.major {
+				margin-bottom: 0.5em;
+			}
+
+			> ul {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 0.4em;
+
+				> li {
+					border: 0;
+					margin: 0;
+					padding: 0;
+
+					> a, > span {
+						align-items: center;
+						background: _palette(bg);
+						border-radius: _size(border-radius);
+						display: flex;
+						justify-content: center;
+						min-height: 2.75rem;
+						overflow-wrap: anywhere;
+						padding: 0.35em;
+						text-align: center;
+					}
+				}
+			}
+		}
 	}
